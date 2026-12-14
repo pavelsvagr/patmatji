@@ -37,6 +37,10 @@ uv run extract_frames.py <YouTube ID epizody>   # kandidáti do ~/.patmatji/fram
 
 Vyber snímky, které za to stojí, a zapiš je do `skills/patmatji/templates.json`: `video` a `t` (sekunda, odpovídá názvu souboru), `crop` (výřez v podílech šířky a výšky), `pos` (kam se vejde text) a `desc` (co je na snímku vidět, podle toho se píše hláška). Pak spusť `uv run extract_frames.py --from-templates`.
 
+Na každé šabloně musí být vidět aspoň jeden z dvojice, Pat nebo Mat. Detaily rukou, rekvizit a prázdné záběry do šablon nepatří, bez loutky meme nedává smysl.
+
+Všechny šablony najednou si prohlédneš přes `python3 gallery.py`: vyrobí `~/.patmatji/templates.html` s výřezy, pozicemi textu a popisy a otevře ji v prohlížeči. S názvy epizod (`python3 gallery.py dilna gril`) ukáže jen šablony z nich.
+
 ## Upozornění
 
 Výstupy jsou vulgární, je to účel. Pat a Mat jsou dílo studia AIF a Patmat film, tenhle projekt s nimi nemá nic společného.

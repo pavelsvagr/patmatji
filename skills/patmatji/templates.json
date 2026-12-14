@@ -92,17 +92,6 @@
   "desc": "Pat sedí nad křížovkou v novinách, ruku u pusy, usilovně přemýšlí."
  },
  {
-  "id": "krizovka-0154",
-  "video": "QN5c-EFt-7U",
-  "t": 154,
-  "file": "templates/krizovka-0154.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Pat od stolu napřaženou rukou ukazuje někam pryč."
- },
- {
   "id": "krizovka-0192",
   "video": "QN5c-EFt-7U",
   "t": 192,
@@ -170,29 +159,6 @@
   "desc": "Pat a Mat si potřásají rukama, dohodnuto."
  },
  {
-  "id": "krizovka-0461",
-  "video": "QN5c-EFt-7U",
-  "t": 461,
-  "file": "templates/krizovka-0461.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Pat a Mat stojí proti sobě, oba se založenýma rukama, nikdo neustoupí."
- },
- {
-  "id": "vylet-0085",
-  "video": "ZXbwF38gYB8",
-  "t": 85,
-  "file": "templates/vylet-0085.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b",
-   "t"
-  ],
-  "desc": "Detail ruky, která drží pohlednici s loukou a vesnicí v dálce."
- },
- {
   "id": "vylet-0147",
   "video": "ZXbwF38gYB8",
   "t": 147,
@@ -235,17 +201,6 @@
    "b"
   ],
   "desc": "Mat se zoufale opírá hlavou a rukou o televizi, na které je jen zrnění."
- },
- {
-  "id": "porucha-0260",
-  "video": "b_175Qm5IfM",
-  "t": 260,
-  "file": "templates/porucha-0260.jpg",
-  "crop": "0.3,0.1,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Mat stojí na střeše u antény z drátů a kol a drží dvě pokličky jako činely."
  },
  {
   "id": "svetlo-0086",
@@ -293,28 +248,6 @@
   "desc": "Mat tlačí Pata rukou do hrudi a přimáčkává ho ke dveřím."
  },
  {
-  "id": "svetlo-0133",
-  "video": "dhS416rn2H4",
-  "t": 133,
-  "file": "templates/svetlo-0133.jpg",
-  "crop": "0.3,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Pat z profilu v teplém světle, nehybně a vážně hledí před sebe."
- },
- {
-  "id": "svetlo-0139",
-  "video": "dhS416rn2H4",
-  "t": 139,
-  "file": "templates/svetlo-0139.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Detail ruky, která ukazováčkem ukazuje na jedno místo na šachovnici."
- },
- {
   "id": "stromecek-0099",
   "video": "e0oXXsQGYvs",
   "t": 99,
@@ -325,18 +258,6 @@
    "tl"
   ],
   "desc": "Mat v detailu z profilu řeže modrou pilkou větev vánočního stromku."
- },
- {
-  "id": "stromecek-0138",
-  "video": "e0oXXsQGYvs",
-  "t": 138,
-  "file": "templates/stromecek-0138.jpg",
-  "crop": "0.15,0.0,0.95,1.0",
-  "pos": [
-   "b",
-   "t"
-  ],
-  "desc": "Mat stojí čelem a obě ruce má na hrudi v gestu „kdo, já?“."
  },
  {
   "id": "stromecek-0137",
@@ -370,17 +291,6 @@
    "b"
   ],
   "desc": "Mat objímá náruč větví ze stromku a tiskne si je k obličeji."
- },
- {
-  "id": "dlazdice-0196",
-  "video": "gX6iEWiGZgY",
-  "t": 196,
-  "file": "templates/dlazdice-0196.jpg",
-  "crop": "0.1,0.0,0.75,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Mat stojí shrbeně na dvoře u káry, ruce rozhozené, něco hledá na zemi."
  },
  {
   "id": "dlazdice-0208",
@@ -518,17 +428,6 @@
   "desc": "Mat ukazuje prstem na prázdnou zeď a za zády schovává nůž."
  },
  {
-  "id": "tapety-0445",
-  "video": "sebkjBe-Hu4",
-  "t": 445,
-  "file": "templates/tapety-0445.jpg",
-  "crop": "0.2,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Mat s prstem u pusy zamyšleně hledí na zeď, za zády drží nůž."
- },
- {
   "id": "tapety-0425",
   "video": "sebkjBe-Hu4",
   "t": 425,
@@ -650,39 +549,6 @@
   "desc": "Pat klečí u motoru ze sekačky a rozpřahuje se na něj kladivem."
  },
  {
-  "id": "dlazdice-0368",
-  "video": "gX6iEWiGZgY",
-  "t": 368,
-  "file": "templates/dlazdice-0368.jpg",
-  "crop": "0.1,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Pat nese v náručí oranžový motor ze sekačky a nedůvěřivě si ho prohlíží."
- },
- {
-  "id": "dlazdice-0414",
-  "video": "gX6iEWiGZgY",
-  "t": 414,
-  "file": "templates/dlazdice-0414.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Mat stojí u hromady rozbitých dlaždic a oběma rukama svírá kladivo."
- },
- {
-  "id": "dlazdice-0480",
-  "video": "gX6iEWiGZgY",
-  "t": 480,
-  "file": "templates/dlazdice-0480.jpg",
-  "crop": "0.25,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Pat a Mat stojí zády ke kameře a prohlížejí si svou věžičku poslepovanou z rozbitých dlaždic."
- },
- {
   "id": "jablko-0173",
   "video": "oD6dlB0fCI0",
   "t": 173,
@@ -726,17 +592,6 @@
    "b"
   ],
   "desc": "Mat a Pat natahují ruce vzhůru k červenému jablku, které jim padá z nebe."
- },
- {
-  "id": "jablko-0085",
-  "video": "oD6dlB0fCI0",
-  "t": 85,
-  "file": "templates/jablko-0085.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Pat a Mat z obou stran objímají vysokou věž beden s jablky a snaží se ji udržet."
  },
  {
   "id": "garaz-0026",
@@ -792,28 +647,6 @@
    "t"
   ],
   "desc": "Pat a Mat se z obou stran opírají o auto bez kapoty a zírají na odhalený motor."
- },
- {
-  "id": "garaz-0454",
-  "video": "oiLAXl7_Kvc",
-  "t": 454,
-  "file": "templates/garaz-0454.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Detail ruky, která zamyká obrovský visací zámek na řetězu."
- },
- {
-  "id": "garaz-0461",
-  "video": "oiLAXl7_Kvc",
-  "t": 461,
-  "file": "templates/garaz-0461.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Plechová garáž omotaná řetězem s obřím zámkem, auto stojí venku vedle ní zabalené v igelitu."
  },
  {
   "id": "garaz-0391",
@@ -1014,18 +847,6 @@
   "desc": "Mat leží na okraji střechy a spouští dolů kabel, Pat se pod ním vyklání z okna."
  },
  {
-  "id": "porucha-0144",
-  "video": "b_175Qm5IfM",
-  "t": 144,
-  "file": "templates/porucha-0144.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b",
-   "t"
-  ],
-  "desc": "Stará televize, na obrazovce jen zrnění a pruhy."
- },
- {
   "id": "porucha-0451",
   "video": "b_175Qm5IfM",
   "t": 451,
@@ -1079,17 +900,6 @@
    "t"
   ],
   "desc": "Mat stojí před chalupou a v ruce drží červenou motorovou pilu."
- },
- {
-  "id": "voda-0260",
-  "video": "1r-RySu59co",
-  "t": 260,
-  "file": "templates/voda-0260.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Detail ruky s motorovou pilou, která se zařezává do laťkového plotu."
  },
  {
   "id": "voda-0337",
@@ -1147,17 +957,6 @@
   "desc": "Pat a Mat sedí proti sobě nad šachovnicí a mlčky se měří pohledem."
  },
  {
-  "id": "svetlo-0051",
-  "video": "dhS416rn2H4",
-  "t": 51,
-  "file": "templates/svetlo-0051.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Mat v detailu drží krabičku a pozorně si čte, co je na ní napsáno."
- },
- {
   "id": "svetlo-0064",
   "video": "dhS416rn2H4",
   "t": 64,
@@ -1169,29 +968,6 @@
   "desc": "Mat stojí v kuchyni a spokojeně si mne ruce."
  },
  {
-  "id": "svetlo-0021",
-  "video": "dhS416rn2H4",
-  "t": 21,
-  "file": "templates/svetlo-0021.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t",
-   "b"
-  ],
-  "desc": "Šachovnice zavalená hromadou vysypaných bílých figurek, ruce se v nich přehrabují."
- },
- {
-  "id": "svetlo-0256",
-  "video": "dhS416rn2H4",
-  "t": 256,
-  "file": "templates/svetlo-0256.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Detail ruky ve tmě, která vytahuje sirku z krabičky zápalek."
- },
- {
   "id": "svetlo-0302",
   "video": "dhS416rn2H4",
   "t": 302,
@@ -1201,17 +977,6 @@
    "b"
   ],
   "desc": "Mat vykukuje zpoza závěsu ve dveřích a usmívá se."
- },
- {
-  "id": "svetlo-0449",
-  "video": "dhS416rn2H4",
-  "t": 449,
-  "file": "templates/svetlo-0449.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Pat a Mat sedí v šeru nad rozehranými šachy, Mat si podpírá hlavu a přemýšlí."
  },
  {
   "id": "svetlo-0083",
@@ -1236,17 +1001,6 @@
   "desc": "Pat leží v křesle zavalený vánočním stromkem, zpod větví mu kouká jen ruka."
  },
  {
-  "id": "stromecek-0232",
-  "video": "e0oXXsQGYvs",
-  "t": 232,
-  "file": "templates/stromecek-0232.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Televize s rozbitou obrazovkou, ve které vězí zaražená stříbrná vánoční ozdoba."
- },
- {
   "id": "stromecek-0143",
   "video": "e0oXXsQGYvs",
   "t": 143,
@@ -1256,18 +1010,6 @@
    "b"
   ],
   "desc": "Mat stojí u stromku a v rukou drží bílý provaz."
- },
- {
-  "id": "krizovka-0015",
-  "video": "QN5c-EFt-7U",
-  "t": 15,
-  "file": "templates/krizovka-0015.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b",
-   "t"
-  ],
-  "desc": "Detail starého budíku se zvonky."
  },
  {
   "id": "krizovka-0083",
@@ -1281,17 +1023,6 @@
   "desc": "Mat skloněný nad stolem soustředěně vyplňuje křížovku tužkou."
  },
  {
-  "id": "krizovka-0146",
-  "video": "QN5c-EFt-7U",
-  "t": 146,
-  "file": "templates/krizovka-0146.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Pat s červenou tužkou v ruce se sklání nad stolem s mapou, křížovkou a žehličkou a přemýšlí."
- },
- {
   "id": "krizovka-0171",
   "video": "QN5c-EFt-7U",
   "t": 171,
@@ -1301,17 +1032,6 @@
    "b"
   ],
   "desc": "Pat stojí rozkročený přede dveřmi, ruce v bok, a dívá se přímo do kamery."
- },
- {
-  "id": "krizovka-0450",
-  "video": "QN5c-EFt-7U",
-  "t": 450,
-  "file": "templates/krizovka-0450.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "b"
-  ],
-  "desc": "Detail vyluštěné křížovky, oranžově zvýrazněná políčka dávají ALBERT EINSTEIN."
  },
  {
   "id": "krizovka-0464",
@@ -1325,17 +1045,6 @@
   "desc": "Pat a Mat stojí vedle sebe čelem ke kameře a oba rozhazují rukama, „my nic“."
  },
  {
-  "id": "krizovka-0465",
-  "video": "QN5c-EFt-7U",
-  "t": 465,
-  "file": "templates/krizovka-0465.jpg",
-  "crop": "0.0,0.0,1.0,1.0",
-  "pos": [
-   "t"
-  ],
-  "desc": "Pokoj zdemolovaný na třísky, po podlaze se válí zbytky stroje, nářadí a nábytku."
- },
- {
   "id": "krizovka-0056",
   "video": "QN5c-EFt-7U",
   "t": 56,
@@ -1345,5 +1054,2282 @@
    "b"
   ],
   "desc": "Mat sedí v křesle nad křížovkou a zvedá ruku, jako by někoho zastavoval."
+ },
+ {
+  "id": "voda-0068",
+  "video": "1r-RySu59co",
+  "t": 68,
+  "file": "templates/voda-0068.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí rozkročený před kůlnou, jednu ruku na dveřích, druhou rozpaženou. Sem nikdo nepůjde."
+ },
+ {
+  "id": "voda-0074",
+  "video": "1r-RySu59co",
+  "t": 74,
+  "file": "templates/voda-0074.jpg",
+  "crop": "0.0,0.0,0.8,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí u modré branky a hřbetem ruky si utírá čelo."
+ },
+ {
+  "id": "voda-0125",
+  "video": "1r-RySu59co",
+  "t": 125,
+  "file": "templates/voda-0125.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat sedí v autě a zvedá dlaň, Mat se před ním krčí u svazku latí."
+ },
+ {
+  "id": "voda-0159",
+  "video": "1r-RySu59co",
+  "t": 159,
+  "file": "templates/voda-0159.jpg",
+  "crop": "0.0,0.0,0.8,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat objímá svazek latí a tiskne ho k sobě."
+ },
+ {
+  "id": "voda-0206",
+  "video": "1r-RySu59co",
+  "t": 206,
+  "file": "templates/voda-0206.jpg",
+  "crop": "0.0,0.0,0.85,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat jde s rozpaženýma rukama kolem modré branky."
+ },
+ {
+  "id": "voda-0241",
+  "video": "1r-RySu59co",
+  "t": 241,
+  "file": "templates/voda-0241.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Velký detail Matovy hlavy v čepici, sklopený pohled někam dolů."
+ },
+ {
+  "id": "voda-0246",
+  "video": "1r-RySu59co",
+  "t": 246,
+  "file": "templates/voda-0246.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí za dvěma žlutými židlemi a drží se jejich opěradel."
+ },
+ {
+  "id": "voda-0362",
+  "video": "1r-RySu59co",
+  "t": 362,
+  "file": "templates/voda-0362.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat stojí těsně u sebe a společně nesou kus plotu."
+ },
+ {
+  "id": "voda-0385",
+  "video": "1r-RySu59co",
+  "t": 385,
+  "file": "templates/voda-0385.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat se naklání přes okraj studny a kouká dolů do ní."
+ },
+ {
+  "id": "voda-0487",
+  "video": "1r-RySu59co",
+  "t": 487,
+  "file": "templates/voda-0487.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat stojí zády ke kameře na břehu a zvedají ruce nad zatopeným údolím."
+ },
+ {
+  "id": "porucha-0138",
+  "video": "b_175Qm5IfM",
+  "t": 138,
+  "file": "templates/porucha-0138.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat se zaklání a oběma rukama drží nad hlavou televizní anténu."
+ },
+ {
+  "id": "svetlo-0040",
+  "video": "dhS416rn2H4",
+  "t": 40,
+  "file": "templates/svetlo-0040.jpg",
+  "crop": "0.0,0.0,0.7,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí v kuchyni a oběma rukama si drží břicho."
+ },
+ {
+  "id": "svetlo-0052",
+  "video": "dhS416rn2H4",
+  "t": 52,
+  "file": "templates/svetlo-0052.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se zakloněnou hlavou sype obsah krabice do hrnce."
+ },
+ {
+  "id": "svetlo-0058",
+  "video": "dhS416rn2H4",
+  "t": 58,
+  "file": "templates/svetlo-0058.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat vysypává z krabice figurky na šachovnici."
+ },
+ {
+  "id": "svetlo-0067",
+  "video": "dhS416rn2H4",
+  "t": 67,
+  "file": "templates/svetlo-0067.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí v kuchyni, ruce u břicha, a ohlíží se přes rameno."
+ },
+ {
+  "id": "svetlo-0078",
+  "video": "dhS416rn2H4",
+  "t": 78,
+  "file": "templates/svetlo-0078.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat zvedá nad hlavu plech na pečení, Mat stojí před ním zády a nic netuší."
+ },
+ {
+  "id": "svetlo-0160",
+  "video": "dhS416rn2H4",
+  "t": 160,
+  "file": "templates/svetlo-0160.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat klečí před Patem a rukou ho drží za bradu."
+ },
+ {
+  "id": "svetlo-0346",
+  "video": "dhS416rn2H4",
+  "t": 346,
+  "file": "templates/svetlo-0346.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat v kuchyni zabírá oběma rukama za dlouhé prkno jako za páku."
+ },
+ {
+  "id": "stromecek-0049",
+  "video": "e0oXXsQGYvs",
+  "t": 49,
+  "file": "templates/stromecek-0049.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat se zakloněnou hlavou sahá rukou do větví vánočního stromku."
+ },
+ {
+  "id": "stromecek-0075",
+  "video": "e0oXXsQGYvs",
+  "t": 75,
+  "file": "templates/stromecek-0075.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat v detailu vykukuje zpoza větví vánočního stromku."
+ },
+ {
+  "id": "dlazdice-0194",
+  "video": "gX6iEWiGZgY",
+  "t": 194,
+  "file": "templates/dlazdice-0194.jpg",
+  "crop": "0.0,0.0,0.75,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat běží přes dvůr se zaťatými pěstmi."
+ },
+ {
+  "id": "dlazdice-0213",
+  "video": "gX6iEWiGZgY",
+  "t": 213,
+  "file": "templates/dlazdice-0213.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat sedí na konci dlouhého prkna položeného přes káru."
+ },
+ {
+  "id": "dlazdice-0403",
+  "video": "gX6iEWiGZgY",
+  "t": 403,
+  "file": "templates/dlazdice-0403.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat ukazuje napřaženou rukou na zem před sebou."
+ },
+ {
+  "id": "dlazdice-0407",
+  "video": "gX6iEWiGZgY",
+  "t": 407,
+  "file": "templates/dlazdice-0407.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat drží dlaždici a druhou ruku natahuje za sebe, ať mu někdo něco podá."
+ },
+ {
+  "id": "dlazdice-0409",
+  "video": "gX6iEWiGZgY",
+  "t": 409,
+  "file": "templates/dlazdice-0409.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat podává Matovi dlaždici, Mat po ní natahuje obě ruce."
+ },
+ {
+  "id": "dvere-0277",
+  "video": "jmnmbW-p2Y4",
+  "t": 277,
+  "file": "templates/dvere-0277.jpg",
+  "crop": "0.0,0.0,0.8,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat věší prádlo na šňůru."
+ },
+ {
+  "id": "jablko-0060",
+  "video": "oD6dlB0fCI0",
+  "t": 60,
+  "file": "templates/jablko-0060.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat si vykračuje se žebříkem na rameni."
+ },
+ {
+  "id": "jablko-0182",
+  "video": "oD6dlB0fCI0",
+  "t": 182,
+  "file": "templates/jablko-0182.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat a Pat sedí na zemi mezi rozbitými bednami a vzpamatovávají se z pádu."
+ },
+ {
+  "id": "jablko-0209",
+  "video": "oD6dlB0fCI0",
+  "t": 209,
+  "file": "templates/jablko-0209.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat zvedá obě dlaně v gestu „klid“, Pat se krčí vedle něj a něco svírá v rukou."
+ },
+ {
+  "id": "jablko-0271",
+  "video": "oD6dlB0fCI0",
+  "t": 271,
+  "file": "templates/jablko-0271.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí mezi rozkutálenými jablky a rozhazuje rukama."
+ },
+ {
+  "id": "jablko-0321",
+  "video": "oD6dlB0fCI0",
+  "t": 321,
+  "file": "templates/jablko-0321.jpg",
+  "crop": "0.4,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se u plotu napřahuje dlouhou tyčí nad hlavou."
+ },
+ {
+  "id": "garaz-0030",
+  "video": "oiLAXl7_Kvc",
+  "t": 30,
+  "file": "templates/garaz-0030.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leští hadrem auto, Mat sedí za volantem a dívá se na něj."
+ },
+ {
+  "id": "garaz-0108",
+  "video": "oiLAXl7_Kvc",
+  "t": 108,
+  "file": "templates/garaz-0108.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí na schodech a prohlíží si něco malého v dlaních."
+ },
+ {
+  "id": "garaz-0135",
+  "video": "oiLAXl7_Kvc",
+  "t": 135,
+  "file": "templates/garaz-0135.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat zvedá dlaň proti Patovi, který sedí v autě."
+ },
+ {
+  "id": "garaz-0361",
+  "video": "oiLAXl7_Kvc",
+  "t": 361,
+  "file": "templates/garaz-0361.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat v detailu vykukuje zpoza rohu plechové garáže a drží se ho rukou."
+ },
+ {
+  "id": "garaz-0393",
+  "video": "oiLAXl7_Kvc",
+  "t": 393,
+  "file": "templates/garaz-0393.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se oběma dlaněmi opírá o plechovou stěnu, Mat vedle něj drží drát."
+ },
+ {
+  "id": "garaz-0446",
+  "video": "oiLAXl7_Kvc",
+  "t": 446,
+  "file": "templates/garaz-0446.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se předklání, Mat stojí těsně za ním a oba zírají stejným směrem."
+ },
+ {
+  "id": "nabytek-0137",
+  "video": "pfqNcbA2UiQ",
+  "t": 137,
+  "file": "templates/nabytek-0137.jpg",
+  "crop": "0.3,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí před domovními dveřmi, ruku na břiše, a kouká na ně."
+ },
+ {
+  "id": "nabytek-0189",
+  "video": "pfqNcbA2UiQ",
+  "t": 189,
+  "file": "templates/nabytek-0189.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat objímá Pata a snaží se mu stáhnout kbelík z hlavy."
+ },
+ {
+  "id": "krizovka-0055",
+  "video": "QN5c-EFt-7U",
+  "t": 55,
+  "file": "templates/krizovka-0055.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat se opírá oběma rukama o stolek a zamyšleně kouká stranou."
+ },
+ {
+  "id": "krizovka-0176",
+  "video": "QN5c-EFt-7U",
+  "t": 176,
+  "file": "templates/krizovka-0176.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat si drží ruce u pusy a nervózně kouká, Mat vedle něj píše."
+ },
+ {
+  "id": "krizovka-0179",
+  "video": "QN5c-EFt-7U",
+  "t": 179,
+  "file": "templates/krizovka-0179.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se dívá skrz díru propálenou v mapě, Mat vedle něj píše."
+ },
+ {
+  "id": "krizovka-0430",
+  "video": "QN5c-EFt-7U",
+  "t": 430,
+  "file": "templates/krizovka-0430.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí na zemi opření o zeď, ruce rozhozené, úplně vyřízení."
+ },
+ {
+  "id": "krizovka-0433",
+  "video": "QN5c-EFt-7U",
+  "t": 433,
+  "file": "templates/krizovka-0433.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí na zemi u zdi a společně čtou útržek papíru."
+ },
+ {
+  "id": "krizovka-0463",
+  "video": "QN5c-EFt-7U",
+  "t": 463,
+  "file": "templates/krizovka-0463.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat ukazuje rukou na křížovku přilepenou na zdi, Pat stojí zády."
+ },
+ {
+  "id": "tapety-0038",
+  "video": "sebkjBe-Hu4",
+  "t": 38,
+  "file": "templates/tapety-0038.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat u stolu si z blízka prohlíží sousto na vidličce."
+ },
+ {
+  "id": "tapety-0050",
+  "video": "sebkjBe-Hu4",
+  "t": 50,
+  "file": "templates/tapety-0050.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat sedí u stolu a drží příbor svisle před obličejem."
+ },
+ {
+  "id": "tapety-0058",
+  "video": "sebkjBe-Hu4",
+  "t": 58,
+  "file": "templates/tapety-0058.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí s rukama v bok a prohlíží si zeď pocákanou fleky."
+ },
+ {
+  "id": "tapety-0065",
+  "video": "sebkjBe-Hu4",
+  "t": 65,
+  "file": "templates/tapety-0065.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se před pocákanou zdí drbe vzadu na hlavě."
+ },
+ {
+  "id": "tapety-0098",
+  "video": "sebkjBe-Hu4",
+  "t": 98,
+  "file": "templates/tapety-0098.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat čelem do kamery, s úsměvem napíná před sebou řemen."
+ },
+ {
+  "id": "tapety-0170",
+  "video": "sebkjBe-Hu4",
+  "t": 170,
+  "file": "templates/tapety-0170.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat klečí na rozložené tapetě a zvedá ruku s tužkou."
+ },
+ {
+  "id": "tapety-0194",
+  "video": "sebkjBe-Hu4",
+  "t": 194,
+  "file": "templates/tapety-0194.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat zády ke kameře přitlačuje oběma rukama pruh tapety na zeď."
+ },
+ {
+  "id": "tapety-0204",
+  "video": "sebkjBe-Hu4",
+  "t": 204,
+  "file": "templates/tapety-0204.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat v detailu svírá v náručí roli tapety a v ruce drží její utržený kus."
+ },
+ {
+  "id": "tapety-0246",
+  "video": "sebkjBe-Hu4",
+  "t": 246,
+  "file": "templates/tapety-0246.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat ve dveřích si mne ruce a dívá se stranou."
+ },
+ {
+  "id": "tapety-0283",
+  "video": "sebkjBe-Hu4",
+  "t": 283,
+  "file": "templates/tapety-0283.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat stojí uprostřed pokoje a drží před sebou skládací metr."
+ },
+ {
+  "id": "tapety-0345",
+  "video": "sebkjBe-Hu4",
+  "t": 345,
+  "file": "templates/tapety-0345.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat rozpřahuje ruce před tapetou, která se odchlipuje ze zdi."
+ },
+ {
+  "id": "tapety-0346",
+  "video": "sebkjBe-Hu4",
+  "t": 346,
+  "file": "templates/tapety-0346.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat rozhazuje rukama, v jedné drží štětku od lepidla."
+ },
+ {
+  "id": "tapety-0385",
+  "video": "sebkjBe-Hu4",
+  "t": 385,
+  "file": "templates/tapety-0385.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí s rukama v bok, Mat za ním vykukuje a mává."
+ },
+ {
+  "id": "tapety-0393",
+  "video": "sebkjBe-Hu4",
+  "t": 393,
+  "file": "templates/tapety-0393.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat a Pat stojí nos na nos, oba s rukama na břiše."
+ },
+ {
+  "id": "tapety-0400",
+  "video": "sebkjBe-Hu4",
+  "t": 400,
+  "file": "templates/tapety-0400.jpg",
+  "crop": "0.15,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat stojí sám, ruku na bradě, a zamyšleně hledí před sebe."
+ },
+ {
+  "id": "tapety-0402",
+  "video": "sebkjBe-Hu4",
+  "t": 402,
+  "file": "templates/tapety-0402.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí pod oknem v pokoji s otrhanými tapetami a mává."
+ },
+ {
+  "id": "tapety-0484",
+  "video": "sebkjBe-Hu4",
+  "t": 484,
+  "file": "templates/tapety-0484.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí u prostřeného stolu v pocákaném pokoji a jedí."
+ },
+ {
+  "id": "vylet-0030",
+  "video": "ZXbwF38gYB8",
+  "t": 30,
+  "file": "templates/vylet-0030.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s nákladem na zádech a Pat s kytarou a peřinou na hlavě stojí proti sobě na schodech."
+ },
+ {
+  "id": "vylet-0187",
+  "video": "ZXbwF38gYB8",
+  "t": 187,
+  "file": "templates/vylet-0187.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se rozpřahuje kladivem na auto, Pat vedle drží kufr."
+ },
+ {
+  "id": "vylet-0301",
+  "video": "ZXbwF38gYB8",
+  "t": 301,
+  "file": "templates/vylet-0301.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí na zemi s batohem na zádech, skloněný nad rozloženými mapami."
+ },
+ {
+  "id": "vylet-0353",
+  "video": "ZXbwF38gYB8",
+  "t": 353,
+  "file": "templates/vylet-0353.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat se předklání k Patovi, který sedí na koberci u papírové lodičky."
+ },
+ {
+  "id": "vylet-0356",
+  "video": "ZXbwF38gYB8",
+  "t": 356,
+  "file": "templates/vylet-0356.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat nese lavor, Pat sedí na koberci a čeká."
+ },
+ {
+  "id": "vylet-0384",
+  "video": "ZXbwF38gYB8",
+  "t": 384,
+  "file": "templates/vylet-0384.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat zvedá obě dlaně proti Matovi, který má brýle z ozubených kol."
+ },
+ {
+  "id": "vylet-0396",
+  "video": "ZXbwF38gYB8",
+  "t": 396,
+  "file": "templates/vylet-0396.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se chytá za hlavu, Mat mu pokládá ruku na hruď."
+ },
+ {
+  "id": "vylet-0397",
+  "video": "ZXbwF38gYB8",
+  "t": 397,
+  "file": "templates/vylet-0397.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat stojí proti sobě a oba rozhazují rukama."
+ },
+ {
+  "id": "vylet-0439",
+  "video": "ZXbwF38gYB8",
+  "t": 439,
+  "file": "templates/vylet-0439.jpg",
+  "crop": "0.0,0.0,0.7,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí před fototapetou s podzimním lesem, ruku v bok, a dívá se nahoru."
+ },
+ {
+  "id": "dilna-0081",
+  "video": "_47RhzGMZeQ",
+  "t": 81,
+  "file": "templates/dilna-0081.jpg",
+  "crop": "0.0,0.0,0.75,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí čelem ke kameře s vejcem rozplácnutým přes obličej a zvedá dlaň."
+ },
+ {
+  "id": "dilna-0099",
+  "video": "_47RhzGMZeQ",
+  "t": 99,
+  "file": "templates/dilna-0099.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí nad otevřenou knihou a drbe se na hlavě."
+ },
+ {
+  "id": "dilna-0209",
+  "video": "_47RhzGMZeQ",
+  "t": 209,
+  "file": "templates/dilna-0209.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat podává Matovi převázaný balíček, Mat po něm natahuje ruce."
+ },
+ {
+  "id": "dilna-0223",
+  "video": "_47RhzGMZeQ",
+  "t": 223,
+  "file": "templates/dilna-0223.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat nad rozbaleným balíkem knih bezradně rozhazuje rukou."
+ },
+ {
+  "id": "dilna-0262",
+  "video": "_47RhzGMZeQ",
+  "t": 262,
+  "file": "templates/dilna-0262.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat leží obličejem v hromadě knih a harampádí."
+ },
+ {
+  "id": "dilna-0281",
+  "video": "_47RhzGMZeQ",
+  "t": 281,
+  "file": "templates/dilna-0281.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí čelem, v jedné zdvižené ruce kladivo, ve druhé kleště."
+ },
+ {
+  "id": "dilna-0305",
+  "video": "_47RhzGMZeQ",
+  "t": 305,
+  "file": "templates/dilna-0305.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí čelem a čte si v otevřené knize."
+ },
+ {
+  "id": "dilna-0311",
+  "video": "_47RhzGMZeQ",
+  "t": 311,
+  "file": "templates/dilna-0311.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat drží v ruce pilku a přitom si čte v knize návod."
+ },
+ {
+  "id": "dilna-0343",
+  "video": "_47RhzGMZeQ",
+  "t": 343,
+  "file": "templates/dilna-0343.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat stojí u dveří a drží velkou pilu zuby nahoru."
+ },
+ {
+  "id": "dilna-0370",
+  "video": "_47RhzGMZeQ",
+  "t": 370,
+  "file": "templates/dilna-0370.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat drží oběma rukama červenou vrtačku a míří s ní před sebe."
+ },
+ {
+  "id": "dilna-0464",
+  "video": "_47RhzGMZeQ",
+  "t": 464,
+  "file": "templates/dilna-0464.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí namáčknutí vedle sebe a společně čtou jednu knihu."
+ },
+ {
+  "id": "stunou-0069",
+  "video": "D1Y5Vsy9wdE",
+  "t": 69,
+  "file": "templates/stunou-0069.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat s koštětem vykukuje zpoza sněhuláka, který má na hlavě červený hrnec."
+ },
+ {
+  "id": "stunou-0088",
+  "video": "D1Y5Vsy9wdE",
+  "t": 88,
+  "file": "templates/stunou-0088.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat v křesle se šálou zvedá ruku, Pat stojí před ním zády ke kameře."
+ },
+ {
+  "id": "stunou-0126",
+  "video": "D1Y5Vsy9wdE",
+  "t": 126,
+  "file": "templates/stunou-0126.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat sedí v křesle se šálou kolem krku a v ruce drží otevřenou knížku."
+ },
+ {
+  "id": "stunou-0182",
+  "video": "D1Y5Vsy9wdE",
+  "t": 182,
+  "file": "templates/stunou-0182.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat leží bezvládně na posteli s obkladem na hlavě, Pat od něj odchází s peřinou."
+ },
+ {
+  "id": "stunou-0268",
+  "video": "D1Y5Vsy9wdE",
+  "t": 268,
+  "file": "templates/stunou-0268.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leží zvrácený v křesle s hlavou zakloněnou dozadu, úplně vyřízený."
+ },
+ {
+  "id": "stunou-0274",
+  "video": "D1Y5Vsy9wdE",
+  "t": 274,
+  "file": "templates/stunou-0274.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat sedí v křesle a rozhazuje před sebou rukama."
+ },
+ {
+  "id": "stunou-0321",
+  "video": "D1Y5Vsy9wdE",
+  "t": 321,
+  "file": "templates/stunou-0321.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se šálou a obkladem na hlavě si zakrývá obličej dlaní."
+ },
+ {
+  "id": "stunou-0347",
+  "video": "D1Y5Vsy9wdE",
+  "t": 347,
+  "file": "templates/stunou-0347.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se šálou zvedá obě ruce nad hlavu, Pat si vedle něj drží ruce u pusy."
+ },
+ {
+  "id": "obraz-0094",
+  "video": "5q4LwbTq-7s",
+  "t": 94,
+  "file": "templates/obraz-0094.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat stojí v rámu obrazu s protrženým plátnem, Mat se na něj mlčky dívá."
+ },
+ {
+  "id": "obraz-0163",
+  "video": "5q4LwbTq-7s",
+  "t": 163,
+  "file": "templates/obraz-0163.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat si zakrývá oči, Mat vedle něj drží nad hlavou rám pobitý hřebíky."
+ },
+ {
+  "id": "obraz-0192",
+  "video": "5q4LwbTq-7s",
+  "t": 192,
+  "file": "templates/obraz-0192.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat sedí zhrouceně u zdi, Pat u něj klečí a pokládá mu ruku na rameno."
+ },
+ {
+  "id": "obraz-0194",
+  "video": "5q4LwbTq-7s",
+  "t": 194,
+  "file": "templates/obraz-0194.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat sedí sám na zemi opřený o zeď a rezignovaně kouká před sebe."
+ },
+ {
+  "id": "obraz-0245",
+  "video": "5q4LwbTq-7s",
+  "t": 245,
+  "file": "templates/obraz-0245.jpg",
+  "crop": "0.3,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí rozkročený nad zlatým rámem, ruce v bok."
+ },
+ {
+  "id": "obraz-0276",
+  "video": "5q4LwbTq-7s",
+  "t": 276,
+  "file": "templates/obraz-0276.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat nese na předloktích kus zlatého rámu a soustředěním vyplazuje jazyk."
+ },
+ {
+  "id": "obraz-0290",
+  "video": "5q4LwbTq-7s",
+  "t": 290,
+  "file": "templates/obraz-0290.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat nataženou rukou odstrkuje Pata dlaní v obličeji."
+ },
+ {
+  "id": "obraz-0326",
+  "video": "5q4LwbTq-7s",
+  "t": 326,
+  "file": "templates/obraz-0326.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat se zdviženým ukazováčkem poučuje Mata nad zlatým rámem."
+ },
+ {
+  "id": "obraz-0338",
+  "video": "5q4LwbTq-7s",
+  "t": 338,
+  "file": "templates/obraz-0338.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí u okna, ruku na břiše, a spokojeně se usmívá."
+ },
+ {
+  "id": "obraz-0365",
+  "video": "5q4LwbTq-7s",
+  "t": 365,
+  "file": "templates/obraz-0365.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s kalkulačkou v ruce se usmívá, Pat vedle něj drží velké kružítko."
+ },
+ {
+  "id": "obraz-0403",
+  "video": "5q4LwbTq-7s",
+  "t": 403,
+  "file": "templates/obraz-0403.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat salutuje, Pat si vedle něj zamyšleně mne bradu."
+ },
+ {
+  "id": "obraz-0434",
+  "video": "5q4LwbTq-7s",
+  "t": 434,
+  "file": "templates/obraz-0434.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí čelem ke kameře, ruce složené na břiše, spokojený sám se sebou."
+ },
+ {
+  "id": "obraz-0454",
+  "video": "5q4LwbTq-7s",
+  "t": 454,
+  "file": "templates/obraz-0454.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s otevřenou pusou rozhazuje rukama, Pat ho dlaněmi uklidňuje."
+ },
+ {
+  "id": "pracka-0059",
+  "video": "q2kxZTE0vj0",
+  "t": 59,
+  "file": "templates/pracka-0059.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat tlačí těžkou bednu do schodů, Mat se nad ním chytá za hlavu."
+ },
+ {
+  "id": "pracka-0211",
+  "video": "q2kxZTE0vj0",
+  "t": 211,
+  "file": "templates/pracka-0211.jpg",
+  "crop": "0.0,0.0,0.6,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat si na schodišti utírá čelo kapesníkem, Pat sedí vedle něj úplně hotový."
+ },
+ {
+  "id": "pracka-0315",
+  "video": "q2kxZTE0vj0",
+  "t": 315,
+  "file": "templates/pracka-0315.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat sedí u stolu a zkoumá něco lupou."
+ },
+ {
+  "id": "pracka-0379",
+  "video": "q2kxZTE0vj0",
+  "t": 379,
+  "file": "templates/pracka-0379.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí u stolu a rozhazuje rukama, Mat sedí vedle něj."
+ },
+ {
+  "id": "pracka-0383",
+  "video": "q2kxZTE0vj0",
+  "t": 383,
+  "file": "templates/pracka-0383.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat a Pat sedí u stolu a oba mají obličej schovaný za dopisem, který čtou."
+ },
+ {
+  "id": "pracka-0391",
+  "video": "q2kxZTE0vj0",
+  "t": 391,
+  "file": "templates/pracka-0391.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat přes stůl ukazuje napřaženou rukou na Mata."
+ },
+ {
+  "id": "pracka-0503",
+  "video": "q2kxZTE0vj0",
+  "t": 503,
+  "file": "templates/pracka-0503.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat stojí u pračky a oba zděšeně zvedají ruce nad hlavu."
+ },
+ {
+  "id": "telocvicna-0015",
+  "video": "5oP10VDCwNQ",
+  "t": 15,
+  "file": "templates/telocvicna-0015.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat zezadu sedí vedle sebe a koukají na malou televizi."
+ },
+ {
+  "id": "telocvicna-0107",
+  "video": "5oP10VDCwNQ",
+  "t": 107,
+  "file": "templates/telocvicna-0107.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat roztahuje před hrudí expandér, Mat vedle drží druhý a dívá se."
+ },
+ {
+  "id": "telocvicna-0141",
+  "video": "5oP10VDCwNQ",
+  "t": 141,
+  "file": "templates/telocvicna-0141.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí na zemi opření o sebe, vyčerpaní."
+ },
+ {
+  "id": "telocvicna-0157",
+  "video": "5oP10VDCwNQ",
+  "t": 157,
+  "file": "templates/telocvicna-0157.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat hlavami u sebe čtou jednu knížku."
+ },
+ {
+  "id": "telocvicna-0181",
+  "video": "5oP10VDCwNQ",
+  "t": 181,
+  "file": "templates/telocvicna-0181.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí v hlubokém předklonu a rozpažuje, je vidět jen temeno a ruce."
+ },
+ {
+  "id": "telocvicna-0210",
+  "video": "5oP10VDCwNQ",
+  "t": 210,
+  "file": "templates/telocvicna-0210.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leží obličejem na koberci, ruce a nohy natažené. Konec."
+ },
+ {
+  "id": "telocvicna-0232",
+  "video": "5oP10VDCwNQ",
+  "t": 232,
+  "file": "templates/telocvicna-0232.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat vítězně zvedá obě ruce nad hlavu, Mat sedí vedle a kouká."
+ },
+ {
+  "id": "telocvicna-0289",
+  "video": "5oP10VDCwNQ",
+  "t": 289,
+  "file": "templates/telocvicna-0289.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat stojí vedle sebe a společně zvedají nad hlavu činku z tyče."
+ },
+ {
+  "id": "telocvicna-0299",
+  "video": "5oP10VDCwNQ",
+  "t": 299,
+  "file": "templates/telocvicna-0299.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat si mne bradu, Mat se vedle něj drbe vzadu na hlavě."
+ },
+ {
+  "id": "telocvicna-0346",
+  "video": "5oP10VDCwNQ",
+  "t": 346,
+  "file": "templates/telocvicna-0346.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leží na zemi s hlavou zamotanou do drátu a v ruce svírá tyč."
+ },
+ {
+  "id": "telocvicna-0352",
+  "video": "5oP10VDCwNQ",
+  "t": 352,
+  "file": "templates/telocvicna-0352.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat v šermířském výpadu míří holí před sebe."
+ },
+ {
+  "id": "telocvicna-0377",
+  "video": "5oP10VDCwNQ",
+  "t": 377,
+  "file": "templates/telocvicna-0377.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s drátěnou klecí na hlavě stojí proti Patovi, který se rozpřahuje pánví."
+ },
+ {
+  "id": "telocvicna-0393",
+  "video": "5oP10VDCwNQ",
+  "t": 393,
+  "file": "templates/telocvicna-0393.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat s drátěnou maskou na obličeji zvedá dlaň."
+ },
+ {
+  "id": "telocvicna-0417",
+  "video": "5oP10VDCwNQ",
+  "t": 417,
+  "file": "templates/telocvicna-0417.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat čelem ke kameře si oběma rukama nasazuje na hlavu drátěnou klec."
+ },
+ {
+  "id": "telocvicna-0425",
+  "video": "5oP10VDCwNQ",
+  "t": 425,
+  "file": "templates/telocvicna-0425.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat míří koštětem jako puškou."
+ },
+ {
+  "id": "telocvicna-0462",
+  "video": "5oP10VDCwNQ",
+  "t": 462,
+  "file": "templates/telocvicna-0462.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat leží zamotaní v drátech uprostřed zdemolovaného pokoje."
+ },
+ {
+  "id": "telocvicna-0481",
+  "video": "5oP10VDCwNQ",
+  "t": 481,
+  "file": "templates/telocvicna-0481.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat sedí namáčknutí vedle sebe za televizí a oba koukají do kamery."
+ },
+ {
+  "id": "telocvicna-0487",
+  "video": "5oP10VDCwNQ",
+  "t": 487,
+  "file": "templates/telocvicna-0487.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat si v hlubokém předklonu potřásají rukama."
+ },
+ {
+  "id": "koberec-0096",
+  "video": "BOdyUApormA",
+  "t": 96,
+  "file": "templates/koberec-0096.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat stojí proti sobě a každý drží jeden konec hadice od vysavače."
+ },
+ {
+  "id": "koberec-0132",
+  "video": "BOdyUApormA",
+  "t": 132,
+  "file": "templates/koberec-0132.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat drží plácačku na koberce, Pat stojí před ním s rukama u těla."
+ },
+ {
+  "id": "koberec-0202",
+  "video": "BOdyUApormA",
+  "t": 202,
+  "file": "templates/koberec-0202.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí u okna s rukou v bok a usmívá se."
+ },
+ {
+  "id": "koberec-0288",
+  "video": "BOdyUApormA",
+  "t": 288,
+  "file": "templates/koberec-0288.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat stojí na dvoře, ruce sepnuté před sebou, a spokojeně kouká."
+ },
+ {
+  "id": "koberec-0315",
+  "video": "BOdyUApormA",
+  "t": 315,
+  "file": "templates/koberec-0315.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat visí na laně, pohled shora, a mává rukou do strany."
+ },
+ {
+  "id": "koberec-0340",
+  "video": "BOdyUApormA",
+  "t": 340,
+  "file": "templates/koberec-0340.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat drží zdvižený nůž a dívá se stranou."
+ },
+ {
+  "id": "koberec-0341",
+  "video": "BOdyUApormA",
+  "t": 341,
+  "file": "templates/koberec-0341.jpg",
+  "crop": "0.0,0.0,0.6,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí u okna, ruku na břiše, a druhou mává nad hlavou."
+ },
+ {
+  "id": "koberec-0387",
+  "video": "BOdyUApormA",
+  "t": 387,
+  "file": "templates/koberec-0387.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat stojí nad velkou skvrnou na koberci a koukají na sebe."
+ },
+ {
+  "id": "koberec-0403",
+  "video": "BOdyUApormA",
+  "t": 403,
+  "file": "templates/koberec-0403.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí čelem ke kameře, ruce na břiše, a spokojeně se usmívá."
+ },
+ {
+  "id": "koberec-0436",
+  "video": "BOdyUApormA",
+  "t": 436,
+  "file": "templates/koberec-0436.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat a Pat si v detailu potřásají rukama."
+ },
+ {
+  "id": "koberec-0440",
+  "video": "BOdyUApormA",
+  "t": 440,
+  "file": "templates/koberec-0440.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat a Pat stojí hlavami u sebe, oba se sepnutýma rukama, a spokojeně se na sebe dívají."
+ },
+ {
+  "id": "gramofon-0081",
+  "video": "YOInlpWtaPg",
+  "t": 81,
+  "file": "templates/gramofon-0081.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat se dívají skrz díry v plechových reflektorech, Pat přitom zvedá dlaň."
+ },
+ {
+  "id": "gramofon-0103",
+  "video": "YOInlpWtaPg",
+  "t": 103,
+  "file": "templates/gramofon-0103.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat leží hlavou na stole s trychtýřem na hlavě, zamotaný do drátů."
+ },
+ {
+  "id": "gramofon-0109",
+  "video": "YOInlpWtaPg",
+  "t": 109,
+  "file": "templates/gramofon-0109.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat si drží u ucha plechový trychtýř a naslouchá, ruku na bradě."
+ },
+ {
+  "id": "gramofon-0244",
+  "video": "YOInlpWtaPg",
+  "t": 244,
+  "file": "templates/gramofon-0244.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat rozpažuje obě ruce doširoka."
+ },
+ {
+  "id": "gramofon-0279",
+  "video": "YOInlpWtaPg",
+  "t": 279,
+  "file": "templates/gramofon-0279.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat drží v rukou rozbitou gramofonovou desku a prohlíží si ji."
+ },
+ {
+  "id": "gramofon-0284",
+  "video": "YOInlpWtaPg",
+  "t": 284,
+  "file": "templates/gramofon-0284.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat uprostřed rozmláceného pokoje bezradně rozhazuje rukama."
+ },
+ {
+  "id": "gramofon-0416",
+  "video": "YOInlpWtaPg",
+  "t": 416,
+  "file": "templates/gramofon-0416.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s otevřenou pusou a Pat stojí proti sobě, oba se zdviženýma dlaněma."
+ },
+ {
+  "id": "gramofon-0434",
+  "video": "YOInlpWtaPg",
+  "t": 434,
+  "file": "templates/gramofon-0434.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat vykukuje ze dveří a dívá se přímo do kamery."
+ },
+ {
+  "id": "gramofon-0448",
+  "video": "YOInlpWtaPg",
+  "t": 448,
+  "file": "templates/gramofon-0448.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat ukazuje napřaženou rukou do dálky, Mat se vedle něj drbe na hlavě."
+ },
+ {
+  "id": "gril-0148",
+  "video": "fPXg9gUWS20",
+  "t": 148,
+  "file": "templates/gril-0148.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat zvedá obě ruce nad hlavu, Pat stojí vedle něj s rukama v bok."
+ },
+ {
+  "id": "gril-0162",
+  "video": "fPXg9gUWS20",
+  "t": 162,
+  "file": "templates/gril-0162.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat stojí nad kuřetem upnutým ve svěráku, za nimi rozbité okno."
+ },
+ {
+  "id": "gril-0438",
+  "video": "fPXg9gUWS20",
+  "t": 438,
+  "file": "templates/gril-0438.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se rozpřahuje cihlou, Mat ho rukama zadržuje."
+ },
+ {
+  "id": "gril-0440",
+  "video": "fPXg9gUWS20",
+  "t": 440,
+  "file": "templates/gril-0440.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat míří na Pata pohrabáčem, Pat je natisknutý zády na dveře."
+ },
+ {
+  "id": "gril-0452",
+  "video": "fPXg9gUWS20",
+  "t": 452,
+  "file": "templates/gril-0452.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat se třese zimou a objímá se rukama, Pat stojí vedle s rukama v bok."
+ },
+ {
+  "id": "gril-0455",
+  "video": "fPXg9gUWS20",
+  "t": 455,
+  "file": "templates/gril-0455.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat stojí proti sobě, oba s rukama v bok, a měří se pohledem."
+ },
+ {
+  "id": "skokani-0023",
+  "video": "UvJylqiCNVw",
+  "t": 23,
+  "file": "templates/skokani-0023.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat si čte v lehátku, Pat sedí vedle něj s rukama na břiše a nudí se."
+ },
+ {
+  "id": "skokani-0044",
+  "video": "UvJylqiCNVw",
+  "t": 44,
+  "file": "templates/skokani-0044.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat šťouchá prstem do Mata, který si čte a nevnímá ho."
+ },
+ {
+  "id": "skokani-0051",
+  "video": "UvJylqiCNVw",
+  "t": 51,
+  "file": "templates/skokani-0051.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat se uraženě odvrací s nosem nahoru, Mat si vedle něj dál čte."
+ },
+ {
+  "id": "skokani-0068",
+  "video": "UvJylqiCNVw",
+  "t": 68,
+  "file": "templates/skokani-0068.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat zvedá ukazováček vysoko nad hlavu, dostal nápad. Mat si dál čte."
+ },
+ {
+  "id": "skokani-0086",
+  "video": "UvJylqiCNVw",
+  "t": 86,
+  "file": "templates/skokani-0086.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat si zamyšleně mne bradu, Mat vedle něj čte knížku."
+ },
+ {
+  "id": "skokani-0097",
+  "video": "UvJylqiCNVw",
+  "t": 97,
+  "file": "templates/skokani-0097.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat v lehátku, obličej schovaný za knížkou, kterou čte."
+ },
+ {
+  "id": "skokani-0120",
+  "video": "UvJylqiCNVw",
+  "t": 120,
+  "file": "templates/skokani-0120.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat v lehátku zvedá oči od knížky a dívá se přímo do kamery."
+ },
+ {
+  "id": "skokani-0130",
+  "video": "UvJylqiCNVw",
+  "t": 130,
+  "file": "templates/skokani-0130.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat leží v lehátku se založenýma rukama a hlavou odvrácenou stranou."
+ },
+ {
+  "id": "skokani-0134",
+  "video": "UvJylqiCNVw",
+  "t": 134,
+  "file": "templates/skokani-0134.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat leží rozvalený v lehátku nohama ke kameře a líně zvedá ruku."
+ },
+ {
+  "id": "skokani-0406",
+  "video": "UvJylqiCNVw",
+  "t": 406,
+  "file": "templates/skokani-0406.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí s rukama nad hlavou, drží se hrazdy rogala a usmívá se."
+ },
+ {
+  "id": "stehovani-0064",
+  "video": "dskybITjzS0",
+  "t": 64,
+  "file": "templates/stehovani-0064.jpg",
+  "crop": "0.3,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat nese na zádech celou knihovnu plnou knih."
+ },
+ {
+  "id": "stehovani-0144",
+  "video": "dskybITjzS0",
+  "t": 144,
+  "file": "templates/stehovani-0144.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí opřený zády o vrata a zvedá obě ruce nad hlavu."
+ },
+ {
+  "id": "stehovani-0276",
+  "video": "dskybITjzS0",
+  "t": 276,
+  "file": "templates/stehovani-0276.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí na silnici a drží v klíně pokroucené kolo od auta."
+ },
+ {
+  "id": "stehovani-0329",
+  "video": "dskybITjzS0",
+  "t": 329,
+  "file": "templates/stehovani-0329.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se drží sloupu a druhou rukou si cloní oči."
+ },
+ {
+  "id": "stehovani-0342",
+  "video": "dskybITjzS0",
+  "t": 342,
+  "file": "templates/stehovani-0342.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat u silnice zvedá oběma rukama nad hlavu těžký kámen."
+ },
+ {
+  "id": "stehovani-0407",
+  "video": "dskybITjzS0",
+  "t": 407,
+  "file": "templates/stehovani-0407.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se z auta natahuje a podává ruku Matovi."
+ },
+ {
+  "id": "stehovani-0439",
+  "video": "dskybITjzS0",
+  "t": 439,
+  "file": "templates/stehovani-0439.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat a Mat jedou v červeném autě a oba mávají."
+ },
+ {
+  "id": "brusle-0063",
+  "video": "MsGZyUM1qhY",
+  "t": 63,
+  "file": "templates/brusle-0063.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat zvedá nad hlavu dvě popelnice jako činky."
+ },
+ {
+  "id": "brusle-0402",
+  "video": "MsGZyUM1qhY",
+  "t": 402,
+  "file": "templates/brusle-0402.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat stojí na bruslích uprostřed dvora, ruce v bok."
+ },
+ {
+  "id": "brusle-0403",
+  "video": "MsGZyUM1qhY",
+  "t": 403,
+  "file": "templates/brusle-0403.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí čelem ke kameře s rukama v bok a usmívá se."
+ },
+ {
+  "id": "brusle-0489",
+  "video": "MsGZyUM1qhY",
+  "t": 489,
+  "file": "templates/brusle-0489.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat se chytá za hlavu, Mat sedí vedle něj v troskách rozlámaného kluziště."
+ },
+ {
+  "id": "uklid-0064",
+  "video": "tJVl2KaZqrU",
+  "t": 64,
+  "file": "templates/uklid-0064.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat a Mat stojí nad přeplněnými popelnicemi a dívají se na sebe."
+ },
+ {
+  "id": "uklid-0085",
+  "video": "tJVl2KaZqrU",
+  "t": 85,
+  "file": "templates/uklid-0085.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat leze po čtyřech s poklicí od popelnice na hlavě, Pat ho tlačí před sebou."
+ },
+ {
+  "id": "blatnik-0020",
+  "video": "E59Br5oo3qA",
+  "t": 20,
+  "file": "templates/blatnik-0020.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat drží v ruce elektrickou pilu, Pat se naproti němu opírá o rozřezaný stůl."
+ },
+ {
+  "id": "blatnik-0043",
+  "video": "E59Br5oo3qA",
+  "t": 43,
+  "file": "templates/blatnik-0043.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat padá po zádech z bedny s vrtačkou v ruce."
+ },
+ {
+  "id": "blatnik-0069",
+  "video": "E59Br5oo3qA",
+  "t": 69,
+  "file": "templates/blatnik-0069.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat vynáší ze dveří bednu plnou plechovek a ohlíží se."
+ },
+ {
+  "id": "blatnik-0114",
+  "video": "E59Br5oo3qA",
+  "t": 114,
+  "file": "templates/blatnik-0114.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat mává oběma rukama a naviguje Pata, který couvá autem."
+ },
+ {
+  "id": "blatnik-0244",
+  "video": "E59Br5oo3qA",
+  "t": 244,
+  "file": "templates/blatnik-0244.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat a Pat stojí vedle sebe a dívají se stejným směrem, Mat s otevřenou pusou."
+ },
+ {
+  "id": "blatnik-0246",
+  "video": "E59Br5oo3qA",
+  "t": 246,
+  "file": "templates/blatnik-0246.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Pat ukazuje nataženou rukou před Matem někam mimo záběr."
+ },
+ {
+  "id": "blatnik-0302",
+  "video": "E59Br5oo3qA",
+  "t": 302,
+  "file": "templates/blatnik-0302.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat zvedá palici nad hlavu."
+ },
+ {
+  "id": "blatnik-0308",
+  "video": "E59Br5oo3qA",
+  "t": 308,
+  "file": "templates/blatnik-0308.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat si drží palici těsně u obličeje a prohlíží si ji."
+ },
+ {
+  "id": "blatnik-0321",
+  "video": "E59Br5oo3qA",
+  "t": 321,
+  "file": "templates/blatnik-0321.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Pat zvedá ukazováček, dostal nápad. Mat se na něj dívá."
+ },
+ {
+  "id": "blatnik-0336",
+  "video": "E59Br5oo3qA",
+  "t": 336,
+  "file": "templates/blatnik-0336.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat klečí na zemi a rozpřahuje se kladivem."
+ },
+ {
+  "id": "blatnik-0370",
+  "video": "E59Br5oo3qA",
+  "t": 370,
+  "file": "templates/blatnik-0370.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Pat stojí před brankou a oběma rukama před sebou drží zmuchlaný černý blatník."
+ },
+ {
+  "id": "blatnik-0377",
+  "video": "E59Br5oo3qA",
+  "t": 377,
+  "file": "templates/blatnik-0377.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Detail: Pat kouká vážně stranou, ruce sepnuté před sebou."
+ },
+ {
+  "id": "blatnik-0381",
+  "video": "E59Br5oo3qA",
+  "t": 381,
+  "file": "templates/blatnik-0381.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat i Pat stojí s rukou u pusy nad blatníkem rozjetým na placku."
+ },
+ {
+  "id": "blatnik-0393",
+  "video": "E59Br5oo3qA",
+  "t": 393,
+  "file": "templates/blatnik-0393.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat ukazuje prstem na Pata, který před sebou žmoulá kus blatníku."
+ },
+ {
+  "id": "blatnik-0429",
+  "video": "E59Br5oo3qA",
+  "t": 429,
+  "file": "templates/blatnik-0429.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat kouká dolů přes rameno."
+ },
+ {
+  "id": "blatnik-0229",
+  "video": "E59Br5oo3qA",
+  "t": 229,
+  "file": "templates/blatnik-0229.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat sedí na trávě opřený o ruku, vedle něj leží tyč."
+ },
+ {
+  "id": "okap-0058",
+  "video": "cS9TDmZw_VM",
+  "t": 58,
+  "file": "templates/okap-0058.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat stojí v okně, jednou rukou si zakrývá obličej a druhou mává."
+ },
+ {
+  "id": "okap-0124",
+  "video": "cS9TDmZw_VM",
+  "t": 124,
+  "file": "templates/okap-0124.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leží natažený na zádech na trávníku vedle převrácené stoličky."
+ },
+ {
+  "id": "okap-0155",
+  "video": "cS9TDmZw_VM",
+  "t": 155,
+  "file": "templates/okap-0155.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Detail: Mat si ťuká prstem na tvář a přemýšlí."
+ },
+ {
+  "id": "okap-0225",
+  "video": "cS9TDmZw_VM",
+  "t": 225,
+  "file": "templates/okap-0225.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat zvedá ukazováček a dívá se přímo do kamery."
+ },
+ {
+  "id": "okap-0273",
+  "video": "cS9TDmZw_VM",
+  "t": 273,
+  "file": "templates/okap-0273.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat leží na zádech v hromadě cihel s kbelíkem u nohou, Pat stojí nad ním a kouká."
+ },
+ {
+  "id": "okap-0351",
+  "video": "cS9TDmZw_VM",
+  "t": 351,
+  "file": "templates/okap-0351.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat leží na zemi u cihlové zídky, Mat se nad ním sklání s násadou v ruce."
+ },
+ {
+  "id": "okap-0455",
+  "video": "cS9TDmZw_VM",
+  "t": 455,
+  "file": "templates/okap-0455.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat s kbelíkem naraženým na hlavě a Pat celý od barvy stojí vedle sebe v troskách."
+ },
+ {
+  "id": "kulecnik-0150",
+  "video": "AeQSoSuYRB0",
+  "t": 150,
+  "file": "templates/kulecnik-0150.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat a Pat stojí vedle sebe, Mat kouká dopředu, Pat na něj."
+ },
+ {
+  "id": "kulecnik-0156",
+  "video": "AeQSoSuYRB0",
+  "t": 156,
+  "file": "templates/kulecnik-0156.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Detail: Mat si ťuká prstem na čelo."
+ },
+ {
+  "id": "kulecnik-0178",
+  "video": "AeQSoSuYRB0",
+  "t": 178,
+  "file": "templates/kulecnik-0178.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat si za kulečníkovým stolem zakrývá obličej dlaní, Pat stojí vedle s tágem."
+ },
+ {
+  "id": "kulecnik-0324",
+  "video": "AeQSoSuYRB0",
+  "t": 324,
+  "file": "templates/kulecnik-0324.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Mat i Pat stojí za kulečníkovým stolem s rukou u pusy a zírají na koule."
+ },
+ {
+  "id": "kulecnik-0387",
+  "video": "AeQSoSuYRB0",
+  "t": 387,
+  "file": "templates/kulecnik-0387.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat má hlavu strčenou v záchodové míse, Mat stojí nad ním a kouká."
+ },
+ {
+  "id": "kulecnik-0396",
+  "video": "AeQSoSuYRB0",
+  "t": 396,
+  "file": "templates/kulecnik-0396.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "t"
+  ],
+  "desc": "Pat visí přes záchodovou mísu hlavou dolů."
+ },
+ {
+  "id": "kulecnik-0427",
+  "video": "AeQSoSuYRB0",
+  "t": 427,
+  "file": "templates/kulecnik-0427.jpg",
+  "crop": "0.0,0.0,1.0,1.0",
+  "pos": [
+   "b"
+  ],
+  "desc": "Mat drží v ruce kulečníkovou kouli a prohlíží si ji, Pat stojí vedle s rukama v bok."
  }
 ]
