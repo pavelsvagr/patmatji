@@ -1,6 +1,0 @@
-# Stažená cizí díla (memes z Redditu, snímky z epizod) se necommitují, stahují se skripty.
-data/reddit/
-data/frames/
-data/templates/
-out/
-__pycache__/

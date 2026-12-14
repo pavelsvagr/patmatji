@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["ocrmac"]
 # ///
-"""Doplní do data/reddit/index.json pole `text` (OCR přes macOS Vision, čeština).
+"""Doplní do ~/.patmatji/reddit/index.json pole `text` (OCR přes macOS Vision, čeština).
 
 Použití: uv run ocr_index.py [--data DIR]
 Jen macOS. Záznamy, které už `text` mají, přeskočí.
@@ -14,10 +14,12 @@ from pathlib import Path
 
 from ocrmac import ocrmac
 
+from paths import HOME
+
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default=str(Path(__file__).resolve().parent.parent / "data" / "reddit"))
+    ap.add_argument("--data", default=str(HOME / "reddit"))
     data = Path(ap.parse_args().data)
     index_path = data / "index.json"
     index = json.loads(index_path.read_text())

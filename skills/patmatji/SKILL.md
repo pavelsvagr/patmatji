@@ -19,7 +19,7 @@ Skripty jsou ve složce `scripts/` vedle tohoto souboru (`${CLAUDE_SKILL_DIR}/sc
 | `new` | `python3 "${CLAUDE_SKILL_DIR}/scripts/pick.py" templates` |
 | cokoli jiného | je to téma nebo situace: `python3 "${CLAUDE_SKILL_DIR}/scripts/pick.py" templates -n 8` a udělej nový meme na to téma |
 
-Když chybí `data/templates.json` nebo `data/reddit/index.json`, databáze ještě není stažená: řekni to a odkaž na „Naplnění databáze" níže.
+Když `pick.py` vrátí `"mode": "setup"`, data ještě nejsou stažená: postupuj podle „První spuštění" níže.
 
 ## mode = reddit
 
@@ -33,7 +33,7 @@ Výstup obsahuje `templates` (náhodné šablony) a `examples` (náhodné hláš
 2. Napiš hlášku podle pravidel níže. Hláška musí vycházet z toho, co je na snímku vidět.
 3. Vyrenderuj:
    ```bash
-   uv run -q "${CLAUDE_SKILL_DIR}/scripts/render.py" --image <image> --crop <crop> --caption "<pozice>|<text>" --out "${CLAUDE_SKILL_DIR}/out/$(date +%Y%m%d-%H%M%S).jpg"
+   uv run -q "${CLAUDE_SKILL_DIR}/scripts/render.py" --image <image> --crop <crop> --caption "<pozice>|<text>" --out "$HOME/.patmatji/out/$(date +%Y%m%d-%H%M%S).jpg"
    ```
    Pozici ber z pole `pos` šablony (mřížka `tl t tr / l c r / bl b br`). Dvoudílný vtip má dva `--caption` (typicky `t` a `b`). Zhruba u každého třetího přidej `--crusty`.
 4. Zavolej `"${CLAUDE_SKILL_DIR}/scripts/show.sh" <výstup>`.
@@ -67,12 +67,12 @@ Když uživatel zadá téma (deploy v pátek, code review, porada), hláška ho 
 
 Terčem je adresát zprávy, situace, práce, kutilství, autorita nebo mluvčí sám. Nepiš vtipy, jejichž pointou je národnost, rasa, etnikum, víra, orientace nebo postižení, a nepiš nic o konkrétních soukromých osobách. Hotové memes tohoto druhu `pick.py` z náhodného výběru vynechává.
 
-## Naplnění databáze
+## První spuštění
 
-Data nejsou součástí repozitáře, stahují se skripty (z kořene skillu):
+Obrázky nejsou součástí skillu, stahují se do `~/.patmatji` (asi 250 MB, asi 15 minut). Řekni to uživateli jednou větou, a když souhlasí, spusť na pozadí:
 
 ```bash
-python3 scripts/scrape_reddit.py          # memes z Redditu přes archiv Pullpush, cca 10 minut
-uv run scripts/ocr_index.py               # přepis textu (jen macOS)
-uv run scripts/extract_frames.py --from-templates   # snímky z epizod pro šablony v data/templates.json
+"${CLAUDE_SKILL_DIR}/scripts/setup.sh"
 ```
+
+Skript stáhne snímky z epizod pro šablony, memes z Redditu a na macOS přepíše jejich text. Až doběhne, vyřiď původní požadavek.

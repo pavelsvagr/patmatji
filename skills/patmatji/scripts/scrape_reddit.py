@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stáhne Pat a Mat memes z Redditu (přes archiv Pullpush) do data/reddit/.
+"""Stáhne Pat a Mat memes z Redditu (přes archiv Pullpush) do ~/.patmatji/reddit/.
 
 Reddit anonymní .json endpointy blokuje, proto se metadata berou z api.pullpush.io
 a obrázky přímo z i.redd.it. Skript je idempotentní: co už je v indexu, přeskočí.
@@ -17,6 +17,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+from paths import HOME
 
 API = "https://api.pullpush.io/reddit/search"
 UA = "meme-collector/0.1"
@@ -98,7 +100,7 @@ def images_of_comment(c):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default=str(Path(__file__).resolve().parent.parent / "data" / "reddit"))
+    ap.add_argument("--data", default=str(HOME / "reddit"))
     args = ap.parse_args()
     data = Path(args.data)
     img_dir = data / "images"

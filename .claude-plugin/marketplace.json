@@ -1,0 +1,11 @@
+{
+  "name": "pavelsvagr",
+  "owner": { "name": "Pavel Švagr" },
+  "plugins": [
+    {
+      "name": "patmatji",
+      "source": "./",
+      "description": "Sprosté Pat a Mat memes: náhodný z Redditu, nebo nově vyrobený ze snímku z epizody."
+    }
+  ]
+}

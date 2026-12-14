@@ -10,7 +10,7 @@ Použití:
   uv run extract_frames.py --from-templates
 
 První forma hledá nové kandidáty. Druhá jen stáhne přesně ty snímky, které jsou
-zapsané v data/templates.json (pole `video` a `t`), do data/templates/.
+zapsané v templates.json (pole `video` a `t`), do ~/.patmatji/templates/.
 
 Z každého videa bere snímek každých STEP sekund, zahodí rozmazané (pohyb)
 a skoro stejné jako předchozí ponechaný. Výsledek: OUT/<video_id>/<sekunda>.jpg
@@ -24,6 +24,8 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+
+from paths import HOME, TEMPLATES_JSON
 
 STEP = 1.0          # vzorkování v sekundách
 MIN_SHARP = 60.0    # rozptyl Laplaciánu; pod tím je snímek rozmazaný
@@ -72,11 +74,11 @@ def extract(video, out_dir):
 
 
 def build_templates(data):
-    """Vyrobí data/templates/*.jpg podle data/templates.json."""
+    """Vyrobí ~/.patmatji/templates/*.jpg podle templates.json."""
     import json
     import shutil
 
-    templates = json.loads((data / "templates.json").read_text())
+    templates = json.loads(TEMPLATES_JSON.read_text())
     todo = [t for t in templates if not (data / t["file"]).exists()]
     (data / "templates").mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -105,11 +107,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--from-templates", action="store_true")
-    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "data" / "frames"))
+    ap.add_argument("--out", default=str(HOME / "frames"))
     ap.add_argument("--keep-video", action="store_true")
     args = ap.parse_args()
     if args.from_templates:
-        return build_templates(Path(__file__).resolve().parent.parent / "data")
+        return build_templates(HOME)
     if not args.ids:
         ap.error("zadej aspoň jedno VIDEO_ID, nebo --from-templates")
     out = Path(args.out)

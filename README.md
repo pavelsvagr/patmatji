@@ -13,26 +13,29 @@ Nový meme vzniká tak, že skill vybere snímek z epizody, napíše k němu hl�
 
 ## Instalace
 
-Potřebuješ `python3` a [`uv`](https://docs.astral.sh/uv/). OCR krok funguje jen na macOS.
+Potřebuješ [Claude Code](https://claude.com/claude-code), `python3` a [`uv`](https://docs.astral.sh/uv/).
 
-```bash
-git clone <url tohoto repa>
-cp -r patmatji/.claude/skills/patmatji ~/.claude/skills/
-cd ~/.claude/skills/patmatji
-python3 scripts/scrape_reddit.py                   # memes z Redditu, cca 10 minut, cca 220 MB
-uv run scripts/ocr_index.py                        # přepis textu z memes
-uv run scripts/extract_frames.py --from-templates  # snímky z epizod pro šablony
+V Claude Code spusť:
+
+```text
+/plugin marketplace add pavelsvagr/patmatji
+/plugin install patmatji@pavelsvagr
 ```
 
-Obrázky nejsou součástí repozitáře. Memes z Redditu a snímky ze seriálu jsou díla jiných autorů, skripty si je stáhnou k tobě.
+Potom napiš `/patmatji`. Při prvním spuštění se skill zeptá, jestli může stáhnout obrázky (asi 250 MB, asi 15 minut), a uloží je do `~/.patmatji`. Stáhnout je můžeš i sám skriptem `skills/patmatji/scripts/setup.sh`.
+
+Obrázky nejsou součástí repozitáře. Memes z Redditu a snímky ze seriálu jsou díla jiných autorů, skripty si je stáhnou k tobě. Přepis textu z memes běží jen na macOS; jinde funguje jen výroba nových memes.
+
+Aktualizace: `/plugin marketplace update pavelsvagr`. Stažená data v `~/.patmatji` zůstanou.
 
 ## Jak přidat šablony
 
 ```bash
-uv run scripts/extract_frames.py <YouTube ID epizody>   # kandidáti do data/frames/<id>/
+cd skills/patmatji/scripts
+uv run extract_frames.py <YouTube ID epizody>   # kandidáti do ~/.patmatji/frames/<id>/
 ```
 
-Vyber snímky, které za to stojí, a zapiš je do `data/templates.json`: `video` a `t` (sekunda, odpovídá názvu souboru), `crop` (výřez v podílech šířky a výšky), `pos` (kam se vejde text) a `desc` (co je na snímku vidět, podle toho se píše hláška).
+Vyber snímky, které za to stojí, a zapiš je do `skills/patmatji/templates.json`: `video` a `t` (sekunda, odpovídá názvu souboru), `crop` (výřez v podílech šířky a výšky), `pos` (kam se vejde text) a `desc` (co je na snímku vidět, podle toho se píše hláška). Pak spusť `uv run extract_frames.py --from-templates`.
 
 ## Upozornění
 

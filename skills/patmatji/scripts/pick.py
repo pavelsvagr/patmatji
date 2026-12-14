@@ -10,9 +10,8 @@ import argparse
 import json
 import random
 import re
-from pathlib import Path
+from paths import HOME, TEMPLATES_JSON
 
-DATA = Path(__file__).resolve().parent.parent / "data"
 REDDIT_SHARE = 0.3
 # Memes mířící na etnikum, orientaci apod. se z náhodného výběru vynechávají.
 BLOCK_RE = re.compile(
@@ -21,15 +20,14 @@ BLOCK_RE = re.compile(
 )
 
 
-def load(name):
-    path = DATA / name
+def load(path):
     return json.loads(path.read_text()) if path.exists() else []
 
 
 def reddit_pool():
     seen = set()
     pool = []
-    for e in load("reddit/index.json"):
+    for e in load(HOME / "reddit" / "index.json"):
         text = (e.get("text") or "").strip()
         key = re.sub(r"\W+", "", text.lower())[:40]
         if len(text) < 4 or key in seen or BLOCK_RE.search(text) or e.get("exclude"):
@@ -48,17 +46,17 @@ def pick_reddit():
     e = random.choice(reddit_pool())
     return {
         "mode": "reddit",
-        "image": str(DATA / "reddit" / e["file"]),
+        "image": str(HOME / "reddit" / e["file"]),
         "text": e["text"],
         "source": e["permalink"],
     }
 
 
 def pick_templates(n):
-    templates = load("templates.json")
+    templates = [t for t in load(TEMPLATES_JSON) if (HOME / t["file"]).exists()]
     chosen = random.sample(templates, min(n, len(templates)))
     for t in chosen:
-        t["image"] = str(DATA / t.pop("file"))
+        t["image"] = str(HOME / t.pop("file"))
         t.pop("video", None)
         t.pop("t", None)
     return {"mode": "new", "templates": chosen, "examples": examples(15)}
@@ -69,6 +67,9 @@ def main():
     ap.add_argument("what", choices=["auto", "reddit", "templates", "examples"])
     ap.add_argument("-n", type=int)
     args = ap.parse_args()
+    if not reddit_pool() and not pick_templates(1)["templates"]:
+        print(json.dumps({"mode": "setup", "home": str(HOME)}))
+        return
     if args.what == "auto":
         args.what = "reddit" if random.random() < REDDIT_SHARE and reddit_pool() else "templates"
     if args.what == "reddit":
