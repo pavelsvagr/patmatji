@@ -1,7 +1,7 @@
 {
   "name": "patmatji",
   "description": "Sprosté Pat a Mat memes: náhodný z Redditu, nebo nově vyrobený ze snímku z epizody.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "Pavel Švagr" },
   "repository": "https://github.com/pavelsvagr/patmatji"
 }
